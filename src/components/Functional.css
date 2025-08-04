@@ -1,0 +1,22 @@
+.container{
+    border: 1px solid black;
+    width: fit-content;
+    margin-left: 250px;
+    margin-top: 78px;
+    padding: 80px;
+}
+
+label{
+    margin-top: 8px;
+    margin-left: 15px;
+}
+
+input{
+    margin-top: 8px;
+    margin-left: 10px;
+}
+
+#name{
+
+    margin-left: 40px;
+}

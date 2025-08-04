@@ -1,0 +1,71 @@
+.login-box {
+    background-color: #8fbc8f;
+    width: 400px;
+    margin: 80px auto;
+    padding: 40px;
+    border-radius: 10px;
+    border: 2px solid green;
+   /* box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);*/
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+  
+  .login-box h1 {
+    color: black;
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  
+  .login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+  }
+  
+  .login-box .login-btn {
+    background-color: #4285f4;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .login-box button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .facebook-btn {
+    background-color: #3b5998;
+  }
+  
+  .twitter-btn {
+    background-color: #1da1f2;
+  }
+  
+  .google-btn {
+    background-color: #db4437;
+  }
+  
+  .instagram-btn {
+    background-color: #e1306c;
+  }
+  
+  button i {
+    margin-right: 8px;
+  }
+  

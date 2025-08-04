@@ -1,0 +1,17 @@
+ul{
+ background-color: darkblue;
+ height: 45px;
+
+ padding-top: 15px;
+}
+
+ul li{
+    display: inline;
+    margin-left: 15px;
+}
+
+ul li a{
+    color: white;
+    text-decoration: none;
+
+}
